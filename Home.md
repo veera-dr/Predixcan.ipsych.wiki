@@ -1,1 +1,1 @@
-Welcome to the Predixcan.ipsych wiki!
+Home page!
