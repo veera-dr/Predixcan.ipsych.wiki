@@ -1,0 +1,1 @@
+The PrediXcan software uses only a subset of SNPs to predict the gene expression. The rsids as per 1000 genome database. The information on the SNPs that the software uses to impute gene expression can be found inside the prediction model files (SQL db files) provided by the authors of PrediXcan software.  Each prediction model (db file) has 
