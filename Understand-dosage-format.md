@@ -22,4 +22,4 @@ rs0002  G       A       1 0    1 0    0   0.95
 
 ### MACH dosage format 
 
-The MACH dosage file has one column for each SNP, which is the probability for the alternate allele. It can be any value between 0 and 2. The alternate allele dosage can be calculated from genotype dosages using the formula, `B = AB + BB + BB`.  
+The MACH dosage file has one column for each SNP, which is the probability for the alternate allele. It can be any value between 0 and 2. The alternate allele dosage can be calculated from genotype dosages using the formula, `B = AB + 2*BB` (BB had 2 alternate alleles.  
