@@ -19,3 +19,7 @@ Plink has `--write-dosage` option, which converts the 3 column IMPUTE2 dosage fi
 rs0001  A       C       0 1    0 0    0.9 0.1  
 rs0002  G       A       1 0    1 0    0   0.95
 ```
+
+### MACH dosage format 
+
+The MACH dosage file has one column for each SNP, which is the probability for the alternate allele. It can be any value between 0 and 2. The alternate allele dosage can be calculated from genotype dosages using the formula, `B = AB + BB + BB`.  
