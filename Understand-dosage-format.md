@@ -10,3 +10,7 @@ IMPUTE2 dosage files have 3 columns for each SNP. Given the reference allele is 
 rs0001  A       C       0 1 0   0 0 1   0.9 0.1  0
 rs0002  G       A       1 0 0   1 0 0   0   0.95 0.05
 ```
+
+### Plink dosage format
+
+Plink has `--write-dosage` option, which converts the 3 column IMPUTE2 dosage file to 2 column dosage file (probably to reduce the file size). What it does is, it simply removes the third column of each SNP considering it as redundant since it can be calculated by subtracting the sum of other 2 columns from one (1-(C1+C2)). 
